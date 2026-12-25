@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projeto Odisseia</title>
+<meta name="claude:search" content="Projeto Odisseia, jogos de anatomia em 3D em português e inglês. A pessoa digita o nome de ossos, músculos e nervos, ou segue artérias e veias do abdome da aorta aos ramos e do órgão ao tronco. Tela inicial ilustrada com um barco grego no mar, para celular e computador.">
+<meta name="description" content="Anatomia em 3D para aprender digitando: ossos, músculos, nervos, artérias e veias.">
+<meta property="og:title" content="Projeto Odisseia"><meta property="og:description" content="Anatomia em 3D para aprender digitando: ossos, músculos, nervos, artérias e veias.">
+<meta property="og:image" content="https://caiocesarpaulista2-a11y.github.io/projeto-odisseia/imagens/capa.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:url" content="https://caiocesarpaulista2-a11y.github.io/projeto-odisseia/"><meta property="og:type" content="website">
+<meta name="theme-color" content="#0f5f78"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="imagens/icone-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Odisseia">
+<link rel="icon" href="imagens/icone-192.png">
+<style>
+@font-face{font-family:Forum;src:url(imagens/forum.woff2) format("woff2")}
+:root{color-scheme:light dark;--bg:light-dark(#f3f8f8,#0a222c);--ink:light-dark(#0b2c3a,#e6f1f1);--soft:light-dark(#3f5f6a,#a5c0c5);--line:light-dark(#bcd3d6,#23495a);--act:light-dark(#0f5f78,#8fd3df);--on:light-dark(#fff,#08202a);--code:light-dark(#dfecee,#14384a)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Segoe UI",system-ui,sans-serif}
+h1,h2{font-family:Forum,Georgia,serif;font-weight:400;line-height:1.05;margin:0}
+header{position:relative;height:clamp(340px,54vh,480px);overflow:hidden;background:#f4c9a0}
+header svg{position:absolute;left:0;bottom:0;width:100%;height:100%}
+header div{position:relative;padding:clamp(28px,5vw,56px) max(5vw,16px);color:#0b2c3a}
+h1{font-size:clamp(40px,6vw,72px)}
+header p{margin:10px 0 0;font-size:18px;max-width:32em}
+main{max-width:1240px;margin:auto;padding:clamp(28px,4vw,56px) max(5vw,16px)}
+article{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center;padding-bottom:clamp(32px,4vw,56px)}
+article.so{grid-template-columns:minmax(0,1fr);border-top:1px solid var(--line);padding-top:clamp(28px,4vw,48px)}
+article img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:6px;background:#0d0d0d}
+h2{font-size:36px}
+article p{margin:10px 0 0;color:var(--soft);max-width:56ch}
+.go{display:inline-block;margin-top:20px;padding:12px 26px;min-height:44px;border-radius:6px;background:var(--act);color:var(--on);font-weight:600;text-decoration:none}
+.go:hover{filter:brightness(1.12)}
+a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid #e2703a;outline-offset:3px}
+details{margin-top:18px}
+summary{cursor:pointer;font-weight:600;padding:10px 0}
+ol{margin:4px 0 0;padding-left:22px}li{margin:8px 0}
+code{background:var(--code);padding:2px 7px;border-radius:4px;overflow-wrap:anywhere;font:14px Consolas,monospace}
+button{font:inherit;font-size:14px;margin-left:6px;padding:4px 12px;border:1px solid var(--line);border-radius:4px;background:none;color:inherit;cursor:pointer}
+.next{border-top:1px solid var(--line);padding-top:clamp(28px,4vw,48px)}
+dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 40px;margin:20px 0 0}
+dt{font-weight:600}dd{margin:4px 0 0;color:var(--soft)}
+footer{max-width:1240px;margin:auto;padding:0 max(5vw,16px) 40px;font-size:14px;color:var(--soft)}
+footer a{color:inherit}
+.wa{display:inline-flex;align-items:center;gap:10px;margin-top:18px;padding:11px 20px;min-height:44px;border-radius:6px;background:#0b2c3a;color:#fff;font-weight:600;text-decoration:none}
+#quadro{position:fixed;inset:0;z-index:9;border:0;width:100%;height:100%;background:#0d0d0d}
+[hidden]{display:none!important}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+@media(max-width:760px){header svg{height:68%}.go{display:block;text-align:center}h2{font-size:30px}article,dl{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header>
+<svg viewBox="0 0 1200 440" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4c9a0"/><stop offset="1" stop-color="#ee9c78"/></linearGradient><linearGradient id="m" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2d8ba0"/><stop offset="1" stop-color="#0f5f78"/></linearGradient></defs>
+<path fill="url(#s)" d="M0 0h1200v440H0z"/>
+<circle cx="975" cy="232" r="88" fill="#fbe6c4"/>
+<path fill="#c98474" d="M0 292q90-60 170-44 70-46 150-8 90 14 160 60z"/>
+<path fill="#b06d6c" d="M1200 296V236q-60-22-120 14-50 6-90 46z"/>
+<path fill="url(#m)" d="M0 290h1200v150H0z"/>
+<path fill="#fbe6c4" opacity=".55" d="M900 304h150v4H900zM925 320h104v4H925zM946 338h60v4h-60z"/>
+<g>
+<g transform="translate(0 74) scale(1 .72)"><path fill="#5a2f24" d="M753 96h9v232h-9z"/>
+<path fill="#fff8ea" d="M660 118h196q22 70-6 146H666q-26-76-6-146z"/>
+<path fill="#e7d3b4" d="M660 118h50q-20 74 4 146h-48q-26-76-6-146z"/>
+<path fill="#d9552f" d="M652 166h211q3 18 2 36H651q-2-18 1-36z"/>
+<path fill="#5a2f24" d="M646 110h222v9H646z"/></g>
+<path fill="#7a3f2c" d="M566 268q18 42 60 44h262q52-4 60-70 14 2 20 14-6 92-92 104H640q-70-12-92-86 6-10 18-6z"/>
+<path fill="#4a251d" d="M556 306q24 46 84 54h236q56-8 80-52-30 26-76 28H640q-50-2-84-30z"/>
+<circle cx="908" cy="304" r="9" fill="#fff8ea"/><circle cx="910" cy="304" r="4" fill="#0b2c3a"/>
+<path stroke="#4a251d" stroke-width="5" stroke-linecap="round" d="M660 330l-34 62M710 332l-34 62M760 332l-34 62M810 332l-34 62"/>
+</g>
+<path fill="#1a7189" d="M0 366q50-20 100 0t100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0v74H0z"/>
+<path fill="#0f5f78" d="M0 402q60-18 120 0t120 0 120 0 120 0 120 0 120 0 120 0 120 0 120 0 120 0v38H0z"/>
+</svg>
+<div><h1>Projeto Odisseia</h1><p>Anatomia em 3D para aprender digitando.</p>
+<a class="wa" id="wa" hidden target="_blank" rel="noopener">Enviar por WhatsApp</a></div>
+</header>
+<main>
+<article>
+<img src="imagens/osso.jpg" alt="Jogo Osso a Osso com a estrutura destacada em 3D e o nome para digitar">
+<div><h2>Osso a Osso</h2>
+<p>Digite o nome da estrutura destacada em 3D: 73 ossos, 113 músculos e 71 nervos, em português ou inglês. Funciona sem internet.</p>
+<a class="go" href="apps/osso-a-osso/index.html">Abrir Osso a Osso</a></div>
+</article>
+<article>
+<img src="imagens/vasos.jpg" alt="Modelo 3D com as veias do abdome em azul">
+<div><h2>Vasos do abdome</h2>
+<p>62 artérias e 49 veias em 3D. Siga o sangue da aorta aos ramos, ou parta de um órgão e chegue à aorta ou à cava. Funciona sem internet.</p>
+<a class="go" href="apps/vasos-do-abdome/index.html">Abrir Vasos do abdome</a></div>
+</article>
+<article class="so">
+<div><h2>Ultrassom musculoesquelético</h2>
+<p>Simulador de @iamnotwoodz: mova o transdutor sobre um ombro ou joelho em 3D. É um site externo, em coreano. Use a opção de traduzir página do navegador.</p>
+<a class="go" href="https://bone-ultrasound.vercel.app/" target="_blank" rel="noopener">Abrir ultrassom</a></div>
+</article>
+<section class="next"><h2>Próximas paradas</h2>
+<dl>
+<div><dt>Câncer de reto</dt><dd>Anatomia, TNM e modo blind com SAR e ESGAR.</dd></div>
+<div><dt>Ultrassom do polegar</dt><dd>Primeira das novas articulações.</dd></div>
+</dl></section>
+</main>
+<footer>Osso a Osso e Vasos do abdome são adaptações do Bone Name Typing, <a href="https://www.instagram.com/iamnotwoodz/" target="_blank" rel="noopener">made by @iamnotwoodz</a>. Modelos 3D: BodyParts3D © DBCLS e Z-Anatomy (CC BY-SA). <a href="https://github.com/caiocesarpaulista2-a11y/projeto-odisseia" target="_blank" rel="noopener">Código e licenças</a>. Uso educacional: não serve para diagnóstico.</footer>
+<iframe id="quadro" hidden title="Aplicativo"></iframe>
+<script>
+{
+  const el = (id) => document.getElementById(id);
+  const inFrame = window.top !== window;
+  // Em site próprio: botão de WhatsApp e uso sem internet
+  if (!inFrame && location.protocol === 'https:') {
+    const url = location.origin + location.pathname;
+    el('wa').href = 'https://wa.me/?text=' + encodeURIComponent('Projeto Odisseia: anatomia em 3D para aprender digitando. Abre no celular e no computador, sem instalar nada: ' + url);
+    el('wa').hidden = false;
+    navigator.serviceWorker?.register('sw.js').then(() => navigator.serviceWorker.ready).then((r) => r.active.postMessage('modelos')).catch(() => {});
+  }
+
+  // Dentro de outra página (claude.ai): os apps abrem em um quadro por cima da tela inicial
+  if (inFrame) {
+    const apps = { ossos: 'apps/osso-a-osso/index.html', vasos: 'apps/vasos-do-abdome/index.html' };
+    const show = () => {
+      const src = apps[location.hash.slice(1)];
+      const q = el('quadro');
+      q.hidden = !src;
+      document.body.style.overflow = src ? 'hidden' : '';
+      if (src) { if (q.getAttribute('src') !== src) q.src = src; } else q.removeAttribute('src');
+    };
+    for (const [id, src] of Object.entries(apps)) document.querySelector(`a[href="${src}"]`).setAttribute('href', '#' + id);
+    addEventListener('hashchange', show);
+    addEventListener('message', (e) => { if (e.data === 'odisseia:inicio' && e.source === el('quadro').contentWindow) { location.hash = 'inicio'; show(); } });
+    show();
+  }
+}
+</script>
+</body>
+</html>

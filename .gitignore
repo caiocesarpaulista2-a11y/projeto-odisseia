@@ -1,0 +1,6 @@
+node_modules
+dist
+dist-odisseia
+*.tsbuildinfo
+.env*
+!.env.example
