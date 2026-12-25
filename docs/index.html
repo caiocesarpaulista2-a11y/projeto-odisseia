@@ -88,18 +88,19 @@ footer a{color:inherit}
 <p>62 artérias e 49 veias em 3D. Siga o sangue da aorta aos ramos, ou parta de um órgão e chegue à aorta ou à cava. Funciona sem internet.</p>
 <a class="go" href="apps/vasos-do-abdome/index.html">Abrir Vasos do abdome</a></div>
 </article>
-<article class="so">
-<div><h2>Ultrassom musculoesquelético</h2>
-<p>Simulador de @iamnotwoodz: mova o transdutor sobre um ombro ou joelho em 3D. É um site externo, em coreano. Use a opção de traduzir página do navegador.</p>
-<a class="go" href="https://bone-ultrasound.vercel.app/" target="_blank" rel="noopener">Abrir ultrassom</a></div>
+<article>
+<img src="imagens/ultrassom.jpg" alt="Transdutor sobre o ombro em 3D e a imagem de ultrassom ao lado">
+<div><h2>Ultrassom do ombro</h2>
+<p>Mova o transdutor sobre o ombro em 3D e veja o ultrassom e o corte anatômico na hora. Nove janelas de exame, quatro doenças e dois quizzes, em português e inglês.</p>
+<a class="go" href="apps/ultrassom-do-ombro/index.html">Abrir ultrassom</a></div>
 </article>
 <section class="next"><h2>Próximas paradas</h2>
 <dl>
 <div><dt>Câncer de reto</dt><dd>Anatomia, TNM e modo blind com SAR e ESGAR.</dd></div>
-<div><dt>Ultrassom do polegar</dt><dd>Primeira das novas articulações.</dd></div>
+<div><dt>Ultrassom do polegar</dt><dd>Próxima articulação, no mesmo simulador.</dd></div>
 </dl></section>
 </main>
-<footer>Osso a Osso e Vasos do abdome são adaptações do Bone Name Typing, <a href="https://www.instagram.com/iamnotwoodz/" target="_blank" rel="noopener">made by @iamnotwoodz</a>. Modelos 3D: BodyParts3D © DBCLS e Z-Anatomy (CC BY-SA). <a href="https://github.com/caiocesarpaulista2-a11y/projeto-odisseia" target="_blank" rel="noopener">Código e licenças</a>. Uso educacional: não serve para diagnóstico.</footer>
+<footer>Osso a Osso e Vasos do abdome são adaptações do Bone Name Typing, e o ultrassom foi inspirado no simulador dele, <a href="https://www.instagram.com/iamnotwoodz/" target="_blank" rel="noopener">made by @iamnotwoodz</a>. Modelos 3D: BodyParts3D © DBCLS e Z-Anatomy (CC BY-SA). <a href="https://github.com/caiocesarpaulista2-a11y/projeto-odisseia" target="_blank" rel="noopener">Código e licenças</a>. Uso educacional: não serve para diagnóstico.</footer>
 <iframe id="quadro" hidden title="Aplicativo"></iframe>
 <script>
 {
@@ -115,7 +116,7 @@ footer a{color:inherit}
 
   // Dentro de outra página (claude.ai): os apps abrem em um quadro por cima da tela inicial
   if (inFrame) {
-    const apps = { ossos: 'apps/osso-a-osso/index.html', vasos: 'apps/vasos-do-abdome/index.html' };
+    const apps = { ossos: 'apps/osso-a-osso/index.html', vasos: 'apps/vasos-do-abdome/index.html', ultrassom: 'apps/ultrassom-do-ombro/index.html' };
     const show = () => {
       const src = apps[location.hash.slice(1)];
       const q = el('quadro');
